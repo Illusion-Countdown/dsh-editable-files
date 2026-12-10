@@ -56,7 +56,8 @@ Through an agent (the `plugin_manager` tool):
 plugin_manager install_bundle  target = github:Illusion-Countdown/dsh-editable-files
 ```
 
-Pin a commit if you want a reproducible install: `github:Illusion-Countdown/dsh-editable-files#<sha>`.
+Pin a release for a reproducible install: `github:Illusion-Countdown/dsh-editable-files#v1.0.0`
+(or any commit sha).
 
 After installing, reload the page (or restart the app) if the **Edit** entry does not appear yet.
 
