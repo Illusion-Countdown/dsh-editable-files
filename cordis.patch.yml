@@ -1,0 +1,4 @@
+- insert:
+    - id: editable-files
+      name: 'dsh-editable-files'
+      config: {}

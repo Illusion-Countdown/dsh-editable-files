@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Editable files",
+    "description": "Adds an Edit renderer to the right Sidebar so workspace text files can be changed and saved without leaving DeepSeek Harness.",
+    "detail": "docs/DETAIL.md"
+  }
+}

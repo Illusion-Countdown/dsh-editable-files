@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "可编辑文件",
+    "description": "为右侧边栏增加“编辑”渲染器，可以直接在 DeepSeek Harness 内修改并保存工作区文本文件。",
+    "detail": "docs/DETAIL.md"
+  }
+}
